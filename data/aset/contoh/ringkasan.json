@@ -1,0 +1,81 @@
+{
+ "wilayah": "Kota Surakarta",
+ "objek": "warung bakso",
+ "laporan": {
+  "mentah": 862,
+  "unik_id": 862,
+  "dalam_wilayah": 482,
+  "relevan": 470,
+  "final": 469
+ },
+ "n": 469,
+ "luas_km2": 46.48,
+ "nni": 0.904,
+ "pola": "Mengelompok (clustered)",
+ "moran": 0.118,
+ "moran_p": 0.028,
+ "hotspot": 14,
+ "cakupan": 97.9,
+ "narasi": [
+  "Ditemukan 469 titik warung bakso di wilayah seluas 46.48 km² (kepadatan rata-rata 10.09 titik/km²). Pengukuran memakai CRS EPSG:32749.",
+  "Nearest Neighbour Index R = 0.904 (z = -3.99) → pola sebaran mengelompok (clustered). Jarak rata-rata ke warung bakso terdekat 142 m, sedangkan pada sebaran acak diharapkan 157 m.",
+  "R < 1 menunjukkan pemusatan: usaha cenderung berkumpul di koridor/simpul tertentu (jalan arteri, pasar, kampus, kawasan wisata) — indikasi persaingan lokal yang ketat.",
+  "Moran's I = 0.118 (p = 0.028, unit: Grid heksagon 1000 m) → autokorelasi spasial positif yang signifikan: unit padat bertetangga dengan unit padat."
+ ],
+ "tabel": [
+  {
+   "nama": "Bakso Kuah Mas Isna",
+   "kategori": "Restoran Indonesia",
+   "rating": "5.0",
+   "sumber": "Google Maps"
+  },
+  {
+   "nama": "Bakso dan mie ayam Arto Moro",
+   "kategori": "Kedai Sarapan & Makan Siang",
+   "rating": "5.0",
+   "sumber": "Google Maps"
+  },
+  {
+   "nama": "Bakso Prasmanan Mas H. Amin 2",
+   "kategori": "Restoran",
+   "rating": "5.0",
+   "sumber": "Google Maps"
+  },
+  {
+   "nama": "Penthol bakso blenger",
+   "kategori": "Restoran Bakso",
+   "rating": "5.0",
+   "sumber": "Google Maps"
+  },
+  {
+   "nama": "Bakso,Mie Ayam & Soto Kwali Mbah Ragil",
+   "kategori": "Restoran Bakso",
+   "rating": "5.0",
+   "sumber": "Google Maps"
+  },
+  {
+   "nama": "Bakso Bakar Solo 78",
+   "kategori": "Restoran Bakso",
+   "rating": "5.0",
+   "sumber": "Google Maps"
+  }
+ ],
+ "kolom": [
+  "fid",
+  "nama",
+  "kategori",
+  "alamat",
+  "rating",
+  "jml_ulasan",
+  "telepon",
+  "website",
+  "jam_buka",
+  "lat",
+  "lon",
+  "sumber",
+  "id_sumber",
+  "url",
+  "unit",
+  "jarak_tetangga_m"
+ ]
+}
