@@ -1,0 +1,16 @@
+# hasil kerja (data scraping, ekspor, layout) — dibuat ulang oleh aplikasi
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# lokal
+.claude/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
