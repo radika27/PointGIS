@@ -1,0 +1,3 @@
+Batas provinsi Indonesia (34 provinsi, sebelum pemekaran Papua 2022).
+Sumber: geoBoundaries gbOpen IDN ADM1 (simplified), data OpenStreetMap; lisensi ODbL 1.0.
+Dipakai untuk peta inset (diagram lokasi). Bisa diganti dengan SHP provinsi BIG lewat card Layout.
